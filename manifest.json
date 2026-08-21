@@ -12,9 +12,9 @@
       "type": "image/png"
     },
     {
-      "src": "/swami-samarth-services/icon-512.png",
+      "src": "/swami-samarth-services/icon_512x512.jpg.jpeg",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpg.jpeg"
     }
   ]
 }
