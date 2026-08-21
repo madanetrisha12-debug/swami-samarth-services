@@ -601,28 +601,10 @@ address;
 const whatsappNumber =
 "917589454973";
 
-
-
 const whatsappURL =
+`https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`;
 
-"https://wa.me/" +
-whatsappNumber +
-"?text=" +
-encodeURIComponent(message);
-
-
-
-/*
-बुकिंग केल्यानंतर
-WhatsApp उघडेल
-*/
-
-setTimeout(function(){
-
-window.location.href =
-whatsappURL;
-
-},500);
+window.open(whatsappURL, "_blank");
 
 
 });
