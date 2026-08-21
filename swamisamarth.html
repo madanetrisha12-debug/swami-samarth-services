@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>श्री स्वामी समर्थ सर्व्हिसेस</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(135deg,#0879c9,#00b4d8);
+    color:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    min-height:550px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(135deg,#e0f7ff,#fff7b2);
+}
+
+.hero h1{
+    font-size:45px;
+    color:#075985;
+    margin:20px 0;
+}
+
+.hero p{
+    font-size:21px;
+    margin:10px 0;
+}
+
+.main-photo{
+    width:100%;
+    max-width:700px;
+    max-height:420px;
+    object-fit:contain;
+    border-radius:20px;
+    box-shadow:0 10px 30px #0004;
+    background:white;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 28px;
+    background:#e91e63;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    border:0;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+section{
+    padding:60px 7%;
+}
+
+.title{
+    text-align:center;
+    font-size:34px;
+    color:#075985;
+    margin-bottom:35px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 5px 20px #0002;
+}
+
+.service h3{
+    color:#e91e63;
+    margin:12px;
+}
+
+.booking{
+    background:linear-gradient(135deg,#075985,#00a6c7);
+}
+
+.booking-box{
+    max-width:650px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px #0004;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:14px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+label{
+    font-weight:bold;
+}
+
+.success{
+    display:none;
+    background:#d1fae5;
+    color:#065f46;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+    line-height:1.8;
+}
+
+.contact{
+    text-align:center;
+    background:white;
+}
+
+footer{
+    background:#073b4c;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:700px){
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .main-photo{
+        max-height:300px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+श्री स्वामी समर्थ सर्व्हिसेस
+</div>
+
+<nav>
+<a href="#home">मुख्यपृष्ठ</a>
+<a href="#services">सेवा</a>
+<a href="#booking">बुकिंग</a>
+<a href="#contact">संपर्क</a>
+</nav>
+
+</header>
+
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div>
+
+<!-- तुमचा पाठवलेला फोटो -->
+
+<img
+src="photo.jpg"
+alt="श्री स्वामी समर्थ सर्व्हिसेस"
+class="main-photo"
+>
+
+
+<h1>
+श्री स्वामी समर्थ सर्व्हिसेस
+</h1>
+
+<p>
+योग्य दरात • जलद सेवा • विश्वासार्ह काम
+</p>
+
+<p>
+🧱 वीट &nbsp; • &nbsp;
+🏖️ वाळू &nbsp; • &nbsp;
+⛰️ खडी
+</p>
+
+<a href="#booking" class="btn">
+ऑनलाइन बुकिंग करा
+</a>
+
+</div>
+
+</section>
+
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="title">
+आमच्या सेवा
+</h2>
+
+<div class="services">
+
+<div class="service">
+
+<div style="font-size:50px;">
+🏗️
+</div>
+
+<h3>
+धुम्मस मारणे
+</h3>
+
+<p>
+जलद आणि योग्य पद्धतीने सेवा.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div style="font-size:50px;">
+🧱
+</div>
+
+<h3>
+वीट
+</h3>
+
+<p>
+योग्य दरात वीट उपलब्ध.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div style="font-size:50px;">
+⛰️
+</div>
+
+<h3>
+खडी
+</h3>
+
+<p>
+उत्तम दर्जाची खडी.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div style="font-size:50px;">
+🏖️
+</div>
+
+<h3>
+वाळू
+</h3>
+
+<p>
+योग्य दरात वाळू उपलब्ध.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+
+<h2 class="title" style="color:white;">
+ऑनलाइन बुकिंग
+</h2>
+
+
+<div class="booking-box">
+
+<form id="bookingForm">
+
+
+<label>
+आपले नाव
+</label>
+
+<input
+type="text"
+id="name"
+placeholder="पूर्ण नाव"
+required
+>
+
+
+
+<label>
+मोबाईल नंबर
+</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="मोबाईल नंबर"
+required
+>
+
+
+
+<label>
+सेवा निवडा
+</label>
+
+<select id="service" required>
+
+<option value="">
+-- सेवा निवडा --
+</option>
+
+<option>
+धुम्मस मारणे
+</option>
+
+<option>
+वीट
+</option>
+
+<option>
+वाळू
+</option>
+
+<option>
+खडी
+</option>
+
+</select>
+
+
+
+<label>
+सेवेची तारीख
+</label>
+
+<input
+type="date"
+id="date"
+required
+>
+
+
+
+<label>
+पत्ता
+</label>
+
+<textarea
+id="address"
+rows="4"
+placeholder="सेवा ज्या ठिकाणी हवी आहे तो पत्ता"
+required
+></textarea>
+
+
+
+<button
+class="btn"
+type="submit"
+>
+
+📲 बुकिंग निश्चित करा
+
+</button>
+
+</form>
+
+
+
+<div
+class="success"
+id="success"
+>
+
+<strong>
+✅ बुकिंग यशस्वी!
+</strong>
+
+<br><br>
+
+बुकिंग क्रमांक:
+<strong id="bookingId"></strong>
+
+<br>
+
+ग्राहकाचे नाव:
+<strong id="showName"></strong>
+
+<br>
+
+सेवा:
+<strong id="showService"></strong>
+
+<br><br>
+
+📲 WhatsApp उघडत आहे...
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section
+class="contact"
+id="contact"
+>
+
+<h2 class="title">
+संपर्क
+</h2>
+
+<p>
+📞 अधिक मदने : ७५८९४५४९७३
+</p>
+
+<p>
+📞 अर्जुन मदने : ७०८६६०२४२४
+</p>
+
+<p>
+📞 विकास मदने : ९९३२२७९००३
+</p>
+
+<br>
+
+<p>
+📍 जुना बुधगाव रोड, सांगली
+</p>
+
+</section>
+
+
+
+<footer>
+
+© २०२६ श्री स्वामी समर्थ सर्व्हिसेस
+
+</footer>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+document
+.getElementById("bookingForm")
+.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+
+const name =
+document.getElementById("name").value;
+
+const phone =
+document.getElementById("phone").value;
+
+const service =
+document.getElementById("service").value;
+
+const date =
+document.getElementById("date").value;
+
+const address =
+document.getElementById("address").value;
+
+
+
+// बुकिंग क्रमांक
+
+const bookingId =
+"SSS" +
+Math.floor(
+100000 +
+Math.random()*900000
+);
+
+
+
+document.getElementById("bookingId")
+.innerText=bookingId;
+
+document.getElementById("showName")
+.innerText=name;
+
+document.getElementById("showService")
+.innerText=service;
+
+document.getElementById("success")
+.style.display="block";
+
+
+
+/* ==========================
+   WHATSAPP MESSAGE
+   ========================== */
+
+
+const message =
+
+"🔔 नवीन ऑनलाइन बुकिंग 🔔\n\n" +
+
+"📋 बुकिंग क्रमांक: " +
+bookingId + "\n\n" +
+
+"👤 नाव: " +
+name + "\n\n" +
+
+"📱 मोबाईल: " +
+phone + "\n\n" +
+
+"🛠️ सेवा: " +
+service + "\n\n" +
+
+"📅 तारीख: " +
+date + "\n\n" +
+
+"📍 पत्ता: " +
+address;
+
+
+
+/*
+तुमचा WhatsApp नंबर
+*/
+
+const whatsappNumber =
+"917589454973";
+
+
+
+const whatsappURL =
+
+"https://wa.me/" +
+whatsappNumber +
+"?text=" +
+encodeURIComponent(message);
+
+
+
+/*
+बुकिंग केल्यानंतर
+WhatsApp उघडेल
+*/
+
+setTimeout(function(){
+
+window.location.href =
+whatsappURL;
+
+},500);
+
+
+});
+
+</script>
+
+
+</body>
+</html>
